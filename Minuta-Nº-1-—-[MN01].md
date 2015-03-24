@@ -10,7 +10,10 @@ ________________________________________
 •	**Duración:** 2:30 hs.
 
 •	**Objetivo/s:** Abordar el contexto del problema y los temas a tratar en el primer encuentro con el cliente.
+
 Confección de la primera entrevista.
+
+Creación del nombre y el logo de la Organización. 
 
 ________________________________________
 ## Participantes
