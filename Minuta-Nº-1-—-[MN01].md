@@ -26,7 +26,7 @@ ________________________________________
 
 **1.**	**Primer análisis del problema.**
 
-o	Comprensión del dominio del problema:
+•	Comprensión del dominio del problema:
 
 o	Análisis superficial del contexto donde se implantará el futuro sistema.
 
