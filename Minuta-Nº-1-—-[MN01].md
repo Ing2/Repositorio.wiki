@@ -41,7 +41,7 @@ ________________________________________
 
 **1.	Organización inicial:**
 
-**	Selección de herramientas tecnológicas adecuadas para realizar en linea:**
+	•Selección de herramientas tecnológicas adecuadas para realizar en linea:
 
 	Comunicación eficiente.
 
@@ -49,7 +49,7 @@ ________________________________________
 
 	Escritura de documentos de forma colaborativa.
 
-**	Tratar las pautas de como se desarrollarán los encuentros presenciales y/o virtuales.**
+	•Tratar las pautas de como se desarrollarán los encuentros presenciales y/o virtuales.
 
 ________________________________________
 
