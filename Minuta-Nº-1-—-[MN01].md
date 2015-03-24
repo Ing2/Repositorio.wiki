@@ -28,20 +28,20 @@ ________________________________________
 
 •	Comprensión del dominio del problema:
 
-o	Análisis superficial del contexto donde se implantará el futuro sistema.
+•	Análisis superficial del contexto donde se implantará el futuro sistema.
 
 **2.**	**Temas a tratar con el cliente.**
 
-o	Consideración de cómo encarar el primer encuentro con el cliente.
+•	Consideración de cómo encarar el primer encuentro con el cliente.
 
-o	Elaboración de preguntas tanto abiertas como cerradas para abordar distintos aspectos del manejo actual llevado a cabo por el cliente.
+•	Elaboración de preguntas tanto abiertas como cerradas para abordar distintos aspectos del manejo actual llevado a cabo por el cliente.
 
 ________________________________________
 ## Temas pendientes
 
 **1.	Organización inicial:**
 
-**o	Selección de herramientas tecnológicas adecuadas para realizar en linea:**
+**	Selección de herramientas tecnológicas adecuadas para realizar en linea:**
 
 	Comunicación eficiente.
 
@@ -49,7 +49,7 @@ ________________________________________
 
 	Escritura de documentos de forma colaborativa.
 
-**o	Tratar las pautas de como se desarrollarán los encuentros presenciales y/o virtuales.**
+**	Tratar las pautas de como se desarrollarán los encuentros presenciales y/o virtuales.**
 
 ________________________________________
 
