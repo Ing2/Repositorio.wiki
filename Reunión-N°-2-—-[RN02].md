@@ -30,16 +30,17 @@ ________________________________________
 
 1.	Segunda entrevista.
 
- 	Realización de preguntas hacia los dueños de Bestnid para:
-   Conocer las características deseadas por los dueños de Bestnid del sistema a realizar.
+        Realización de preguntas hacia los dueños de Bestnid para:
 
-   Obtener información del aspecto del sistema que se desea (interfaz).
+          Conocer las características deseadas por los dueños de Bestnid del sistema a realizar.
 
-   Analizar detalles obtenidos de la entrevista para sacar diferentes conclusiones que ayudan a mejorar la realización del sistema.
+          Obtener información del aspecto del sistema que se desea (interfaz).
+
+          Analizar detalles obtenidos de la entrevista para sacar diferentes conclusiones que ayudan a mejorar la realización del sistema.
  
 2.	Primer cuestionario
 
-Se obtuvieron las respuestas del primer cuestionario realizadas por los usuarios del sistema.
+        Se obtuvieron las respuestas del primer cuestionario realizadas por los usuarios del sistema.
 
 ________________________________________
 
