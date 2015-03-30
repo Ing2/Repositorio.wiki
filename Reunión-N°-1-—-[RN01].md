@@ -30,11 +30,11 @@ ________________________________________
 
 1.	Primer entrevista.
 
-	Realización de preguntas hacia los dueños de Bestnid para:
+     Realización de preguntas hacia los dueños de Bestnid para:
 
-     Comprender el dominio del problema
+        Comprender el dominio del problema
 
-     Análisis superficial del contexto donde se implantará el futuro sistema.
+        Análisis superficial del contexto donde se implantará el futuro sistema.
 
 
 ________________________________________
@@ -43,9 +43,9 @@ ________________________________________
 
 1.	Realización de un cuestionario:
 
-     Realizar preguntas de opción múltiple para obtener información de los futuros usuarios del sistema.
+        Realizar preguntas de opción múltiple para obtener información de los futuros usuarios del sistema.
 
-     Sacar conclusiones a partir de lo respondido en los cuestionarios acerca del futuro sistema.
+        Sacar conclusiones a partir de lo respondido en los cuestionarios acerca del futuro sistema.
 
 ________________________________________
 
