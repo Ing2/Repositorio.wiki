@@ -20,4 +20,6 @@
 
 > **Otros:** [Audios | Firmas | Planillas | Logos](https://github.com/Ing2/Repositorio/tree/master/Otros)
 
-> Minutas del Proyecto
+> [Minutas del Proyecto](https://github.com/Ing2/Repositorio/wiki/Minutas-del-Proyecto)
+
+> [Reuniones del Proyecto](https://github.com/Ing2/Repositorio/wiki/Reuniones-del-Proyecto)
