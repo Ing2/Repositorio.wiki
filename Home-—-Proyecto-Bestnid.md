@@ -16,7 +16,7 @@ ________________________________________
 
 ## **Documentos**
 
-**> Especificación de Requisitos de Software - SRS:**
+**> Especificación de Requisitos de Software - SRS: [Revisión 1.0](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Especificaci%C3%B3n%20de%20Requisitos%20de%20Software.pdf)**
 
 **> [Entrevistas](https://github.com/Ing2/Repositorio/tree/master/Documentaci%C3%B3n/Entrevistas):**
 
