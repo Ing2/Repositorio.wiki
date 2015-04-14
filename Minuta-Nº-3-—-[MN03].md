@@ -54,6 +54,8 @@ ________________________________________
 
         Discutir temas tratados en la documentación entregada con los clientes.
 
+2.      Realizar historias de usuario para los clientes.
+
 ________________________________________
 
-**Próxima reunión: Lunes 13 de Abril del 2015**
+**Próxima reunión: Lunes 14 de Abril del 2015**
