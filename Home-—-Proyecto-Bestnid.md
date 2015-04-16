@@ -23,7 +23,7 @@ ________________________________________
    * **Primera (20/03/2015) - [Revisada (.pdf)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Entrevistas/Primer%20entrevista%20(pdf).pdf)
 / [Revisada (.doc)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Entrevistas/Primer%20entrevista%20(doc).docx)**
 
-   * **Segunda (27/03/2015) - [Original (.pdf)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Entrevistas/Segunda%20entrevista.pdf)
+   * **Segunda (27/03/2015) - [Original (.pdf)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Entrevistas/Segunda%20entrevista%20(pdf).pdf)
 / [Original (.doc)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Entrevistas/Segunda%20entrevista%20(doc).docx)**
 
 **> Cuestionario: [Original (.pdf)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Primer%20cuestionario.pdf)
