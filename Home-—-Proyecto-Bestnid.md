@@ -14,20 +14,21 @@ ________________________________________
 
 * [Ordóñez Pablo Andrés](https://github.com/Pablord)
 
+________________________________________
+
 ## **Documentos**
 
-**> Especificación de Requisitos de Software - SRS: [Revisión 2.0 (.pdf)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Especificaci%C3%B3n%20de%20Requisitos%20de%20Software%20(pdf).pdf) / [Revisión 2.0 (.doc)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Especificaci%C3%B3n%20de%20Requisitos%20de%20Software%20(doc).docx)**
+**> Especificación de Requisitos de Software - SRS: [Revisión 1.0 (.doc)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Especificaci%C3%B3n%20de%20Requisitos%20de%20Software%20(Rev%201.0%2C%20.doc).docx) / [Revisión 1.0 (.pdf)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Especificaci%C3%B3n%20de%20Requisitos%20de%20Software%20(Rev%201.0%2C%20.pdf).pdf) | [Revisión 2.0 (.doc)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Especificaci%C3%B3n%20de%20Requisitos%20de%20Software%20(Rev%202.0%2C%20.doc).docx) / [Revisión 2.0 (.pdf)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Especificaci%C3%B3n%20de%20Requisitos%20de%20Software%20(Rev%202.0%2C%20.pdf).pdf)**
 
 **> [Entrevistas](https://github.com/Ing2/Repositorio/tree/master/Documentaci%C3%B3n/Entrevistas):**
 
-   * **Primera (20/03/2015) - [Revisada (.pdf)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Entrevistas/Primer%20entrevista%20(pdf).pdf)
-/ [Revisada (.doc)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Entrevistas/Primer%20entrevista%20(doc).docx)**
+   * **Primera (20/03/2015) - [Original (.doc)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Entrevistas/Primer%20entrevista%20(Original%2C%20.doc).docx) / [Original (.pdf)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Entrevistas/Primer%20entrevista%20(Original%2C%20.pdf).pdf) | [Revisada (.doc)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Entrevistas/Primer%20entrevista%20(Revisada%2C%20.doc).docx) / [Revisada (.pdf)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Entrevistas/Primer%20entrevista%20(Revisada%2C%20.pdf).pdf)**
 
-   * **Segunda (27/03/2015) - [Original (.pdf)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Entrevistas/Segunda%20entrevista%20(pdf).pdf)
-/ [Original (.doc)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Entrevistas/Segunda%20entrevista%20(doc).docx)**
+   * **Segunda (27/03/2015) - [Original (.pdf)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Entrevistas/Segunda%20entrevista%20(Original%2C%20.pdf).pdf)
+/ [Original (.doc)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Entrevistas/Segunda%20entrevista%20(Original%2C%20.doc).docx)**
 
-**> Cuestionario: [Original (.pdf)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Primer%20cuestionario.pdf)
-/ [Original (.doc)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Primer%20cuestionario%20(doc).docx)**
+**> Cuestionario: [Original (.pdf)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Primer%20cuestionario%20(Original%2C%20.pdf).pdf)
+/ [Original (.doc)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Primer%20cuestionario%20(Original%2C%20.doc).docx)**
 
 **> Otros: [Audios | Firmas | Planillas | Logos](https://github.com/Ing2/Repositorio/tree/master/Otros)**
 
