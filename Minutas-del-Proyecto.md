@@ -3,3 +3,7 @@
 * [Minuta Nº 2 — [MN02]](https://github.com/Ing2/Repositorio/wiki/Minuta-N%C2%BA-2-%E2%80%94-%5BMN02%5D)- **24/03/2015**
 
 * [Minuta Nº 3 — [MN03]](https://github.com/Ing2/Repositorio/wiki/Minuta-N%C2%BA-3-%E2%80%94-%5BMN03%5D)- **30/03/2015**
+
+* [Minuta Nº 4 — [MN04]](https://github.com/Ing2/Repositorio/wiki/Minuta-N%C2%BA-4-%E2%80%94-%5BMN04%5D)- **14/04/2015**
+
+* [Minuta Nº 5 — [MN05]](https://github.com/Ing2/Repositorio/wiki/Minuta-N%C2%BA-5-%E2%80%94-%5BMN05%5D)- **15/04/2015**
