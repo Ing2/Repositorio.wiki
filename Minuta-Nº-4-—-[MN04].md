@@ -48,6 +48,9 @@ ________________________________________
 
           En la próxima reunión con los clientes, se revisará en detalle las historias de usuario realizadas para ver que hay que mejorar o cambiar para lograr la satisfacción de ellos.
 
+3. Realización de Modelo Entidad Relación
+
+          En la próxima minuta se debatirá el tema del modelado y se realizarán varios modelos para que el cliente pueda elegir el mas conveniente.
 ________________________________________
 
-**Próxima reunión: Martes 21 de Abril del 2015**
+**Próxima reunión: Miércoles 15 de Abril del 2015**
