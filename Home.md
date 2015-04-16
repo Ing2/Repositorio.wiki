@@ -6,4 +6,4 @@ ________________________________________
 
 ________________________________________
 
-_## **Bienvenidos al Repositorio wiki!**_
+_Bienvenidos al Repositorio wiki!_
