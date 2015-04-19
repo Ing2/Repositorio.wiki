@@ -6,13 +6,15 @@ ________________________________________
 
 ## **Datos de la reunión**
 
-• Fecha: Miércoles 15 de Abril del 2015
+• Fecha: Miércoles 16 de Abril del 2015
 
 • Lugar: Bioblioteca de la Facultad de Informática
 
 • Duración: 1:45 hs.
 
 • Objetivo/s: Realizar varios modelos de entidad relación para luego poder realizar el pasaje a tablas para la Base de Datos.
+
+Observar y corregir las revisiones hechas por nuestros clientes de la documentación entregada previamente.
 
 ________________________________________
 
@@ -37,6 +39,8 @@ ________________________________________
           Se realizó un primer modelo el cual llevó a varias dudas, lo que hizo que realizemos varios modelos diferentes con las dudas que surgieron.
 
 3. Realización de más Modelos de Entidad-Relación
+
+4. Realizar las correcciones de la documentación (SRS y entrevista 1) revisada por los dueños de Bestnid.
 
 ________________________________________
 
