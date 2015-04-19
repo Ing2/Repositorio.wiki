@@ -16,6 +16,16 @@ ________________________________________
 
 ________________________________________
 
+## **Roles de Scrum Master:**
+
+* **Tercera entrega:** [Affonso Nicolás](https://github.com/nicoaffon)
+
+* **Cuarta entrega:** [Coscarelli Mauro Alejandro](https://github.com/Maurokz)
+
+* **Primer y segunda entrega:** [Ordóñez Pablo Andrés](https://github.com/Pablord)
+
+________________________________________
+
 ## **Documentos**
 
 **> Especificación de Requisitos de Software - SRS: [Revisión 1.0 (.doc)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Especificaci%C3%B3n%20de%20Requisitos%20de%20Software%20(Rev%201.0%2C%20.doc).docx) / [Revisión 1.0 (.pdf)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Especificaci%C3%B3n%20de%20Requisitos%20de%20Software%20(Rev%201.0%2C%20.pdf).pdf) | [Revisión 2.0 (.doc)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Especificaci%C3%B3n%20de%20Requisitos%20de%20Software%20(Rev%202.0%2C%20.doc).docx) / [Revisión 2.0 (.pdf)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Especificaci%C3%B3n%20de%20Requisitos%20de%20Software%20(Rev%202.0%2C%20.pdf).pdf)**
