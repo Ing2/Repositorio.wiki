@@ -1,3 +1,9 @@
+________________________________________
+
+![Servicios Informáticos](https://s-media-cache-ak0.pinimg.com/originals/f8/cd/18/f8cd185ae08b1d7ac41d2da052a2fc98.jpg)
+
+________________________________________
+
 * [Minuta Nº 1 — [MN01]](https://github.com/Ing2/Repositorio/wiki/Minuta-N%C2%BA-1-%E2%80%94-%5BMN01%5D)- **13/03/2015**
 
 * [Minuta Nº 2 — [MN02]](https://github.com/Ing2/Repositorio/wiki/Minuta-N%C2%BA-2-%E2%80%94-%5BMN02%5D)- **24/03/2015**
