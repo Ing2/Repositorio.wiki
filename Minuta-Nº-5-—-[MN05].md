@@ -50,6 +50,9 @@ ________________________________________
 
           Discutir con los clientes las dudas surgidas acerca de los Modelos de Entidad-Relación realizados.
 
+2. Revisión de las historias de usuarios.
+
+3. Entrega de historias de usuarios y del Modelado de Entidad Relación, mediante la herramienta adecuada.
 ________________________________________
 
 **Próxima reunión: Viernes 17 de Abril del 2015**
