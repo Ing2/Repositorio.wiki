@@ -30,7 +30,7 @@ ________________________________________
 
 **> Especificación de Requisitos de Software - SRS: [Revisión 1.0 (.doc)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Especificaci%C3%B3n%20de%20Requisitos%20de%20Software%20(Rev%201.0%2C%20.doc).docx) / [Revisión 1.0 (.pdf)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Especificaci%C3%B3n%20de%20Requisitos%20de%20Software%20(Rev%201.0%2C%20.pdf).pdf) | [Revisión 2.0 (.doc)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Especificaci%C3%B3n%20de%20Requisitos%20de%20Software%20(Rev%202.0%2C%20.doc).docx) / [Revisión 2.0 (.pdf)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Especificaci%C3%B3n%20de%20Requisitos%20de%20Software%20(Rev%202.0%2C%20.pdf).pdf)**
 
-**> Modelo de Entidad-Relación: [DER (Original)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Diagrama%20Entidad%20Relacion-Bestnid.pdf)**
+**> Modelo de Entidad-Relación: [DER (.pdf, Original)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Diagrama%20Entidad%20Relacion-Bestnid.pdf)**
 
 **> [Entrevistas](https://github.com/Ing2/Repositorio/tree/master/Documentaci%C3%B3n/Entrevistas):**
 
