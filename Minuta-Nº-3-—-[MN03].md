@@ -58,4 +58,4 @@ ________________________________________
 
 ________________________________________
 
-**Próxima reunión: Lunes 14 de Abril del 2015**
+**Próxima reunión: Martes 14 de Abril del 2015**
