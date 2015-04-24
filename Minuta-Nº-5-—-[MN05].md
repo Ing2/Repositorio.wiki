@@ -55,4 +55,4 @@ ________________________________________
 3. Entrega de historias de usuarios y del Modelado de Entidad Relación, mediante la herramienta adecuada.
 ________________________________________
 
-**Próxima reunión: Viernes 22 de Abril del 2015**
+**Próxima reunión: Miércoles 22 de Abril del 2015**
