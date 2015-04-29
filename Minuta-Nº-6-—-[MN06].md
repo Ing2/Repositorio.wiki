@@ -61,5 +61,5 @@ ________________________________________
 
 ________________________________________
 
-**Próxima reunión: Viernes 24 de Abril del 2015**
+**Próxima reunión: Miércoles 29 de Abril del 2015**
 
