@@ -8,7 +8,7 @@ ________________________________________
 
 • Fecha: Miércoles 6 de Abril del 2015
 
-• Lugar: Casa de Nico.
+• Lugar: Casa de Nicolás.
 
 • Duración: 5:00 hs.
 
