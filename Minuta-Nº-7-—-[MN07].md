@@ -42,4 +42,4 @@ ________________________________________
 
 ________________________________________
 
-**Próxima reunión: Martes 5 de Mayo del 2015**
+**Próxima reunión: Miércoles 6 de Mayo del 2015**
