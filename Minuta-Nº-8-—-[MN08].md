@@ -6,7 +6,7 @@ ________________________________________
 
 ## **Datos de la reunión**
 
-• Fecha: Miércoles 6 de Abril del 2015
+• Fecha: Miércoles 6 de Mayo del 2015
 
 • Lugar: Casa de Nicolás.
 
