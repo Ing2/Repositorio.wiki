@@ -32,8 +32,9 @@ ________________________________________
 
 **> Modelo de Entidad-Relación: [DER (.pdf, Original)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Diagrama%20Entidad%20Relacion-Bestnid.pdf)**
 
-**> Plan de Gestión de Proyecto: [Revisión 1.0 (.doc))](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Plan%20de%20Gesti%C3%B3n%20de%20Proyecto%20(Rev%201.0%2C%20.doc).docx)/ [Revisión 1.0 (.pdf)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Plan%20de%20Gesti%C3%B3n%20de%20Proyecto%20(Rev%201.0%2C.pdf).pdf)**
+**> Plan de Gestión de Proyecto: [Revisión 1.0 (.doc))](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Plan%20de%20Gesti%C3%B3n%20de%20Proyecto%20(Rev%201.0%2C%20.doc).docx)/ [Revisión 1.0 (.pdf)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Plan%20de%20Gesti%C3%B3n%20de%20Proyecto%20(Rev%201.0%2C.pdf).pdf) | [Revisión 2.0 (.doc)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Plan%20de%20Gesti%C3%B3n%20de%20Proyecto%20(Rev%202.0%2C%20.doc).docx)/ [Revisión 2.0 (.pdf)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Plan%20de%20Gesti%C3%B3n%20de%20Proyecto%20(Rev%202.0%2C%20.pdf).pdf)**
 
+**> Plan de Gestión de Proyecto, tratamiento de riesgos: [Revisión 1.0 (.doc)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Plan%20de%20Gesti%C3%B3n%20de%20Proyecto%2C%20tratamiento%20de%20riesgos%20(Rev%201.0%2C%20.doc).docx)/[Revisión 1.0 (.pdf)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Plan%20de%20Gesti%C3%B3n%20de%20Proyecto%2C%20tratamiento%20de%20riesgos%20(Rev%201.0%2C%20.pdf).pdf)**
 
 **> [Entrevistas](https://github.com/Ing2/Repositorio/tree/master/Documentaci%C3%B3n/Entrevistas):**
 
