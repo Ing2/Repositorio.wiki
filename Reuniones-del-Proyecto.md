@@ -13,3 +13,7 @@ ________________________________________
 * [Reunión N° 4 — [RN04]](https://github.com/Ing2/Repositorio/wiki/Reuni%C3%B3n-N%C2%B0-4-%E2%80%94-%5BRN04%5D)- **17/04/2015**
 
 * [Reunión N° 5 — [RN05]](https://github.com/Ing2/Repositorio/wiki/Reuni%C3%B3n-N%C2%B0-5-%E2%80%94-%5BRN05%5D)- **24/04/2015**
+
+* [Reunión N° 6 — [RN06]](https://github.com/Ing2/Repositorio/wiki/Reuni%C3%B3n-N%C2%B0-6-%E2%80%94-%5BRN06%5D)- **08/05/2015**
+
+* [Reunión N° 7 — [RN07]](https://github.com/Ing2/Repositorio/wiki/Reuni%C3%B3n-N%C2%B0-7-%E2%80%94-%5BRN07%5D)- **15/05/2015**
