@@ -36,6 +36,8 @@ ________________________________________
 
 **> Plan de Gestión de Proyecto, tratamiento de riesgos: [Revisión 1.0 (.doc)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Plan%20de%20Gesti%C3%B3n%20de%20Proyecto%2C%20tratamiento%20de%20riesgos%20(Rev%201.0%2C%20.doc).docx)/ [Revisión 1.0 (.pdf)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Plan%20de%20Gesti%C3%B3n%20de%20Proyecto%2C%20tratamiento%20de%20riesgos%20(Rev%201.0%2C%20.pdf).pdf)**
 
+**> Diseño de interfaces: [Revisión 1.0 (.doc)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Dise%C3%B1o%20de%20interfaces%20(Rev%201.0%2C%20.doc).docx)/ [Revisión 1.0 (.pdf)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Dise%C3%B1o%20de%20interfaces%20(Rev%201.0%2C%20.pdf).pdf)**
+
 **> [Entrevistas](https://github.com/Ing2/Repositorio/tree/master/Documentaci%C3%B3n/Entrevistas):**
 
    * **Primera (20/03/2015) - [Original (.doc)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Entrevistas/Primer%20entrevista%20(Original%2C%20.doc).docx) / [Original (.pdf)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Entrevistas/Primer%20entrevista%20(Original%2C%20.pdf).pdf) | [Revisada (.doc)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Entrevistas/Primer%20entrevista%20(Revisada%2C%20.doc).docx) / [Revisada (.pdf)](https://github.com/Ing2/Repositorio/blob/master/Documentaci%C3%B3n/Entrevistas/Primer%20entrevista%20(Revisada%2C%20.pdf).pdf)**
