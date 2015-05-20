@@ -51,4 +51,4 @@ ________________________________________
 
 ________________________________________
 
-**Próxima reunión: Miercoles 20 de Mayo del 2015**
+**Próxima reunión: Miércoles 20 de Mayo del 2015**
