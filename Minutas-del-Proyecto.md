@@ -22,6 +22,6 @@ ________________________________________
 
 * [Minuta Nº 9 — [MN09]](https://github.com/Ing2/Repositorio/wiki/Minuta-N%C2%BA-9-%E2%80%94-%5BMN09%5D)- **13/05/2015**
 
-* [Minuta Nº 10— [MN10]](https://github.com/Ing2/Repositorio/wiki/Minuta-N%C2%BA-10%E2%80%94-%5BMN10%5D)- **10/05/2015**
+* [Minuta Nº 10— [MN10]](https://github.com/Ing2/Repositorio/wiki/Minuta-N%C2%BA-10%E2%80%94-%5BMN10%5D)- **19/05/2015**
 
 * [Minuta Nº 11— [MN11]](https://github.com/Ing2/Repositorio/wiki/Minuta-N%C2%BA-11%E2%80%94-%5BMN11%5D)- **20/05/2015**
