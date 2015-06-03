@@ -10,7 +10,7 @@ ________________________________________
 
 • Lugar: Casa de Pablo.
 
-• Duración: 4:00 hs.
+• Duración: 6:00 hs.
 
 • Objetivo/s:  Continuar el desarrollo de las funcionalidades del sistema.
 
@@ -41,4 +41,4 @@ ________________________________________
 
 ________________________________________
 
-**Próxima reunión: Viernes 29 de Mayo del 2015**
+**Próxima reunión: Miercoles 3 de Junio del 2015**
