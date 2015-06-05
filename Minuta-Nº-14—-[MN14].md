@@ -10,7 +10,7 @@ ________________________________________
 
 • Lugar: Skype.
 
-• Duración: 3:30 hs.
+• Duración: 6:30 hs.
 
 • Objetivo/s:  Arreglar las validaciones correspondientes a la funcionalidad de inicio de sesión y registro.
 
