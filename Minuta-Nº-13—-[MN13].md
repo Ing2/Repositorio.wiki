@@ -46,4 +46,4 @@ ________________________________________
 
 ________________________________________
 
-**Próxima reunión: Viernes 5 de Junio del 2015**
+**Próxima reunión: Jueves 4 de Junio del 2015**
