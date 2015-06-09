@@ -40,4 +40,4 @@ ________________________________________
 
 ________________________________________
 
-**Próxima reunión: Miércoles 10 de Junio del 2015**
+**Próxima reunión: Sábado 6 de Junio del 2015**
