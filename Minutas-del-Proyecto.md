@@ -37,3 +37,5 @@ ________________________________________
 * [Minuta Nº 16— [MN16]](https://github.com/Ing2/Repositorio/wiki/Minuta-N%C2%BA-16%E2%80%94-%5BMN16%5D)- **06/06/2015**
 
 * [Minuta Nº 17— [MN17]](https://github.com/Ing2/Repositorio/wiki/Minuta-N%C2%BA-17%E2%80%94-%5BMN17%5D)- **09/06/2015**
+
+* [Minuta Nº 18— [MN18]](https://github.com/Ing2/Repositorio/wiki/Minuta-N%C2%BA-18%E2%80%94-%5BMN18%5D)- **19/06/2015**
