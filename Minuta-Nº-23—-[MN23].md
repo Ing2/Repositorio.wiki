@@ -6,9 +6,9 @@ ________________________________________
 
 ## **Datos de la reunión**
 
-• Fecha: Jueves 25 de Junio del 2015
+• Fecha: Sábado 27 de Junio del 2015
 
-• Lugar: Casa de Pablo.
+• Lugar: Facultad de Informática.
 
 • Duración: 4:45 hs.
 
