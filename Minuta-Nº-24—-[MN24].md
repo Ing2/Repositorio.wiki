@@ -6,7 +6,7 @@ ________________________________________
 
 ## **Datos de la reunión**
 
-• Fecha: Jueves 25 de Junio del 2015
+• Fecha: Martes 30 de Junio del 2015
 
 • Lugar: Casa de Pablo.
 
