@@ -39,3 +39,17 @@ ________________________________________
 * [Minuta Nº 17— [MN17]](https://github.com/Ing2/Repositorio/wiki/Minuta-N%C2%BA-17%E2%80%94-%5BMN17%5D)- **09/06/2015**
 
 * [Minuta Nº 18— [MN18]](https://github.com/Ing2/Repositorio/wiki/Minuta-N%C2%BA-18%E2%80%94-%5BMN18%5D)- **19/06/2015**
+
+* [Minuta Nº 19— [MN19]](https://github.com/Ing2/Repositorio/wiki/Minuta-N%C2%BA-19%E2%80%94-%5BMN19%5D)- **22/06/2015**
+
+* [Minuta Nº 20— [MN20]](https://github.com/Ing2/Repositorio/wiki/Minuta-N%C2%BA-20%E2%80%94-%5BMN20%5D)- **24/06/2015**
+
+* [Minuta Nº 21— [MN21]](https://github.com/Ing2/Repositorio/wiki/Minuta-N%C2%BA-21%E2%80%94-%5BMN21%5D)- **25/06/2015**
+
+* [Minuta Nº 22— [MN22]](https://github.com/Ing2/Repositorio/wiki/Minuta-N%C2%BA-22%E2%80%94-%5BMN22%5D)- **26/06/2015**
+
+* [Minuta Nº 23— [MN23]](https://github.com/Ing2/Repositorio/wiki/Minuta-N%C2%BA-23%E2%80%94-%5BMN23%5D)- **27/06/2015**
+
+* [Minuta Nº 24— [MN24]](https://github.com/Ing2/Repositorio/wiki/Minuta-N%C2%BA-24%E2%80%94-%5BMN24%5D)- **30/06/2015**
+
+* [Minuta Nº 25— [MN25]](https://github.com/Ing2/Repositorio/wiki/Minuta-N%C2%BA-25%E2%80%94-%5BMN25%5D)- **2/07/2015**
