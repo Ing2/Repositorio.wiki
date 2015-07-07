@@ -27,3 +27,5 @@ ________________________________________
 * [Reunión N° 11 — [RN11]](https://github.com/Ing2/Repositorio/wiki/Reuni%C3%B3n-N%C2%B0-11-%E2%80%94-%5BRN11%5D)- **19/06/2015**
 
 * [Reunión N° 12 — [RN12]](https://github.com/Ing2/Repositorio/wiki/Reuni%C3%B3n-N%C2%B0-12-%E2%80%94-%5BRN12%5D)- **26/06/2015**
+
+* [Reunión N° 13 — [RN13]](https://github.com/Ing2/Repositorio/wiki/Reuni%C3%B3n-N%C2%B0-13-%E2%80%94-%5BRN13%5D)- **03/07/2015**
