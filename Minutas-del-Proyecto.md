@@ -57,3 +57,7 @@ ________________________________________
 * [Minuta Nº 26— [MN26]](https://github.com/Ing2/Repositorio/wiki/Minuta-N%C2%BA-26%E2%80%94-%5BMN26%5D)- **03/07/2015**
 
 * [Minuta Nº 27— [MN27]](https://github.com/Ing2/Repositorio/wiki/Minuta-N%C2%BA-27%E2%80%94-%5BMN27%5D)- **07/07/2015**
+
+* [Minuta Nº 28— [MN28]](https://github.com/Ing2/Repositorio/wiki/Minuta-N%C2%BA-28%E2%80%94-%5BMN28%5D)- **08/07/2015**
+
+* [Minuta Nº 29— [MN29]](https://github.com/Ing2/Repositorio/wiki/Minuta-N%C2%BA-29%E2%80%94-%5BMN29%5D)- **09/07/2015**
