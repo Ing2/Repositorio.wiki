@@ -8,9 +8,9 @@ ________________________________________
 
 • Fecha: Viernes 10 de Julio del 2015
 
-• Lugar: Casa de Pablo.
+• Lugar: Facultad de Informática.
 
-• Duración: 7:15 hs.
+• Duración: 4:15 hs.
 
 • Objetivo/s: Seguir con la realización de las funcionalidades para la tercer Demo y con la corrección de alguna de ellas.
 
